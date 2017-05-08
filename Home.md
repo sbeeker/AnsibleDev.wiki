@@ -1,5 +1,9 @@
 # Welcome to the AnsibleDev wiki!
 
+This repos builds a machine topology as in diagram.
+
+![topology diagram](documents/topology.pdf)
+
 ## Logging onto "control" machine.
 
 ### SSH Key Generation and Usage
